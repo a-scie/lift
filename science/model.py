@@ -101,7 +101,6 @@ class Fetch:
             name=cls.binding_name,
             exe=fetch_exe.placeholder,
             args=tuple([argv1]),
-            description="Fetch files not present in the scie",
         )
 
 
