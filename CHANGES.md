@@ -1,5 +1,10 @@
 # Release Notes
 
+## 0.21.2
+
+This release bumps the internal CPython to 3.14.11 for belated eMudhra mitigations brought forth in
+the CPython 3.14.10 release.
+
 ## 0.21.1
 
 This release fetches the native `scie-jump` that assembles scies using the `[lift.scie_jump]`
